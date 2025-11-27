@@ -1,0 +1,90 @@
+<resources>
+    <!-- App Information -->
+    <string name="app_name">Thusa_Final</string>
+    <string name="app_version">1.0.0</string>
+    <string name="default_web_client_id">520865643674-2rgtmesbcobbrblqdndp095imadklivu.apps.googleusercontent.com</string>
+
+    <!-- Welcome, Login, and Registration -->
+    <string name="welcome">Welcome To Thusa!</string>
+    <string name="login">Login Here!</string>
+    <string name="register">Register Here!</string>
+    <string name="label_register">Create Your Thusa Account</string>
+    <string name="link_register">Don\'t have an account? Register here!</string>
+    <string name="google_sign_in">Sign in with Google</string>
+
+    <!-- Form Labels -->
+    <string name="label_name">Name:</string>
+    <string name="label_username">Username:</string>
+    <string name="label_email">Email:</string>
+    <string name="label_password">Password:</string>
+    <string name="label_confirm_password">Confirm Password:</string>
+    <string name="label_phone">Phone:</string>
+    <string name="label_emergency">Emergency Contact:</string>
+    <string name="label_category">Category:</string>
+    <string name="label_incident_type">Incident Type:</string>
+    <string name="label_details">Details:</string>
+    <string name="location_text">Enter Location:</string>
+    <string name="label_set_location">Location: Not set</string>
+    <string name="label_organiser">User id of the organizer</string>
+    <string name="label_time">Time of the event (HH:MM):</string>
+
+    <!-- Buttons and Actions -->
+    <string name="submit_button">Submit</string>
+    <string name="cancel_button">Cancel</string>
+    <string name="report_button">Report</string>
+    <string name="label_sos">SOS</string>
+    <string name="label_fetch">Use My Location</string>
+    <string name="button_announcement">Post Announcement</string>
+    <string name="button_save">Save Changes</string>
+
+    <!-- Reporting and Announcements -->
+    <string name="report_title">Make a Report</string>
+    <string name="report_hint">Describe the incident you are reporting</string>
+    <string name="edit_announcement">Enter the details of your announcement:</string>
+
+    <!-- Dashboard and Settings -->
+    <string name="dashboard_title">User Dashboard</string>
+    <string name="settings_title">Settings</string>
+
+
+    <!-- Messages -->
+    <string name="success_message">Operation Successful!</string>
+    <string name="error_message">An error occurred. Please try again.</string>
+    <string name="empty_field_error">Please fill in all fields"</string>
+    <string name="password_mismatch_error">Passwords do not match</string>
+    <string name="no_connection_error">Connection failed, please try again!</string>
+
+
+    <string-array name="languages">
+        <item>English</item>
+        <item>IsiZulu</item>
+        <item>IsiXhosa</item>
+        <item>Sesotho</item>
+        <item>Afrikaans</item>
+    </string-array>
+
+    <string-array name="categories">
+        <item>All</item>
+        <item>Business</item>
+        <item>Entertainment</item>
+        <item>General</item>
+        <item>Health</item>
+        <item>Science</item>
+        <item>Sports</item>
+        <item>Community Outreach</item>
+        <item>Infrastructure</item>
+        <item>Education</item>
+        <item>Technology</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="incident_type">
+        <item>Accident</item>
+        <item>Flood</item>
+        <item>Robbery</item>
+        <item>Earthquake</item>
+        <item>Electricity</item>
+        <item>Fire</item>
+        <item>Other</item>
+    </string-array>
+</resources>

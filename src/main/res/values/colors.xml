@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Primary Colours -->
+    <color name="primary">#F36F21</color>
+    <color name="primary_dark">#D55E1C</color>
+    <color name="primary_light">#FFA868</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="button_green">#90EE90</color>
+    <color name="button_red">#FF0000</color>
+
+
+    <!-- Secondary Colours -->
+    <color name="secondary">#005F73</color>
+    <color name="secondary_light">#0A8A9F</color>
+    <color name="secondary_dark">#003D47</color>
+    <color name="on_secondary">#FFFFFF</color>
+
+    <!-- SOS Alert -->
+    <color name="sos_red">#FF3B30</color>
+    <color name="sos_red_dark">#C1271F</color>
+    <color name="sos_warning">#FFCC00</color>
+    <color name="on_sos">#FFFFFF</color>
+
+    <!-- Neutrals -->
+    <color name="background_light">#F9FAFB</color>
+    <color name="surface_light">#FFFFFF</color>
+    <color name="surface_variant">#F1F2F3</color>
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#5F6368</color>
+    <color name="divider">#D9D9D9</color>
+
+    <!-- Dark Mode -->
+    <color name="background_dark">#121212</color>
+    <color name="surface_dark">#1E1E1E</color>
+    <color name="surface_variant_dark">#2A2A2A</color>
+    <color name="text_primary_dark">#FFFFFF</color>
+    <color name="text_secondary_dark">#CCCCCC</color>
+
+    <!-- Feedback -->
+    <color name="success">#4CAF50</color>
+    <color name="warning">#FF9800</color>
+    <color name="error">#D32F2F</color>
+
+
+</resources>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Thusa_Final</string>
+    <string name="app_version">1.0.0</string>
+    <string name="google_sign_in">Sign in with Google</string>
+    <string name="login">Login Here!</string>
+    <string name="register">Register Here!</string>
+    <string name="default_web_client_id">520865643674-2rgtmesbcobbrblqdndp095imadklivu.apps.googleusercontent.com</string>
+    <string name="link_register">Don\'t have an account? Register here!</string>
+    <string name="welcome">Welcome To Thusa!</string>
+    <string-array name="languages">
+        <item>English</item>
+        <item>IsiZulu</item>
+        <item>IsiXhosa</item>
+        <item>Sesotho</item>
+        <item>Afrikaans</item>
+    </string-array>
+
+
+    <string-array name="categories">
+        <item>All</item>
+        <item>Business</item>
+        <item>Entertainment</item>
+        <item>General</item>
+        <item>Health</item>
+        <item>Science</item>
+        <item>Sports</item>
+        <item>Community Outreach</item>
+        <item>Infrastructure</item>
+        <item>Education</item>
+        <item>Technology</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="incident_type">
+        <item>Accident</item>
+        <item>Flood</item>
+        <item>Robbery</item>
+        <item>Earthquake</item>
+        <item>Electricity</item>
+        <item>Fire</item>
+        <item>Other</item>
+    </string-array>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Button xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/btnSOS"
+    android:layout_width="match_parent"
+    android:layout_height="200dp"
+    android:text ="@string/label_sos"
+    android:textSize="36sp"
+    android:textColor="@color/white"
+    android:backgroundTint="@color/sos_red"
+    android:layout_margin="32dp"
+    android:elevation="6dp"
+    android:textAllCaps="true">
+
+</Button>

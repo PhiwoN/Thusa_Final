@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Information -->
+    <string name="app_name">Thusa_Final</string>
+    <string name="app_version">1.0.0</string>
+    <string name="default_web_client_id">520865643674-2rgtmesbcobbrblqdndp095imadklivu.apps.googleusercontent.com</string>
+
+    <!-- Welcome, Login, and Registration -->
+    <string name="welcome">Welkom!</string>
+    <string name="login">Teken In</string>
+    <string name="register">Registreer</string>
+    <string name="label_register">Skep Jou Thusa-rekening</string>
+    <string name="link_register">Het jy nie \'n rekening nie? Registreer hier!</string>
+    <string name="google_sign_in">Teken in met Google</string>
+
+    <!-- Form Labels -->
+    <string name="label_name">Naam:</string>
+    <string name="label_username">Gebruikersnaam:</string>
+    <string name="label_email">E-pos:</string>
+    <string name="label_password">Wagwoord:</string>
+    <string name="label_confirm_password">Bevestig Wagwoord:</string>
+    <string name="label_phone">Foon:</string>
+    <string name="label_emergency">Noodkontak:</string>
+    <string name="label_category">Kategorie:</string>
+    <string name="label_incident_type">Tipe Voorval:</string>
+    <string name="label_details">Besonderhede:</string>
+    <string name="location_text">Voer Ligging In:</string>
+    <string name="label_set_location">Ligging: Nie ingestel</string>
+    <string name="label_organiser">Gebruiker-ID van die organiseerder</string>
+    <string name="label_time">Tyd van die gebeurtenis (HH:MM):</string>
+
+    <!-- Buttons and Actions -->
+    <string name="submit_button">Dien In</string>
+    <string name="cancel_button">Kanselleer</string>
+    <string name="report_button">Rapporteer</string>
+    <string name="label_sos">SOS</string>
+    <string name="label_fetch">Gebruik My Ligging</string>
+    <string name="button_announcement">Plaas Aankondiging</string>
+    <string name="button_save">Stoor Veranderinge</string>
+
+    <!-- Reporting and Announcements -->
+    <string name="report_title">Maak \'n Verslag</string>
+    <string name="report_hint">Beskryf die voorval wat jy rapporteer</string>
+    <string name="edit_announcement">Voer die besonderhede van jou aankondiging in:</string>
+
+    <!-- Dashboard and Settings -->
+    <string name="dashboard_title">Gebruikerspaneel</string>
+    <string name="settings_title">Instellings</string>
+
+    <!-- Messages -->
+    <string name="success_message">Operasie Suksesvol!</string>
+    <string name="error_message">\'n Fout het voorgekom. Probeer asseblief weer.</string>
+    <string name="empty_field_error">Vul asseblief alle velde in.</string>
+    <string name="password_mismatch_error">Wagwoorde stem nie ooreen nie.</string>
+    <string name="no_connection_error">Verbinding het misluk, probeer asseblief weer!</string>
+
+    <!-- String arrays  -->
+    <string-array name="languages">
+        <item>Engels</item>
+        <item>isiZulu</item>
+        <item>isiXhosa</item>
+        <item>Sesotho</item>
+        <item>Afrikaans</item>
+    </string-array>
+
+    <string-array name="categories">
+        <item>Alles</item>
+        <item>Besigheid</item>
+        <item>Vermaak</item>
+        <item>Algemeen</item>
+        <item>Gesondheid</item>
+        <item>Wetenskap</item>
+        <item>Sport</item>
+        <item>Gemeenskapsuitreik</item>
+        <item>Infrastruktuur</item>
+        <item>Onderwys</item>
+        <item>Tegnologie</item>
+        <item>Ander</item>
+    </string-array>
+
+    <string-array name="incident_type">
+        <item>Ongeluk</item>
+        <item>Vloed</item>
+        <item>Roof</item>
+        <item>Aardbewing</item>
+        <item>Elektrisiteit</item>
+        <item>Brand</item>
+        <item>Ander</item>
+    </string-array>
+
+</resources>
+

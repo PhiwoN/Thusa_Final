@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Information -->
+    <string name="app_name">Thusa_Final</string>
+    <string name="app_version">1.0.0</string>
+    <string name="default_web_client_id" translatable="false">520865643674-2rgtmesbcobbrblqdndp095imadklivu.apps.googleusercontent.com</string>
+
+    <!-- Welcome, Login, and Registration -->
+    <string name="welcome">Rea o amohela!</string>
+    <string name="login">Kena</string>
+    <string name="register">Ingodise</string>
+    <string name="label_register">Etsa Akhaonto ya hao ya Thusa</string>
+    <string name="link_register">Ha o na akhaonto? Ingodise mona!</string>
+    <string name="google_sign_in">Kena ka Google</string>
+
+    <!-- Form Labels -->
+    <string name="label_name">Lebitso:</string>
+    <string name="label_username">Lebitso la mosebedisi:</string>
+    <string name="label_email">Imeile:</string>
+    <string name="label_password">Pswete:</string>
+    <string name="label_confirm_password">Netefatsa Pswete:</string>
+    <string name="label_phone">Mohala:</string>
+    <string name="label_emergency">Motho wa tshohanyetso:</string>
+    <string name="label_category">Sehlopha:</string>
+    <string name="label_incident_type">Mofuta wa ketsahalo:</string>
+    <string name="label_details">Dintlha:</string>
+    <string name="location_text">Kenya Sebaka:</string>
+    <string name="label_set_location">Sebaka: Ha se a bewa</string>
+    <string name="label_organiser">ID ya mosebedisi ya mohlophisi</string>
+    <string name="label_time">Nako ya ketsahalo (HH:MM):</string>
+
+    <!-- Buttons and Actions -->
+    <string name="submit_button">Romela</string>
+    <string name="cancel_button">Hlakola</string>
+    <string name="report_button">Tlaleha</string>
+    <string name="label_sos">SOS</string>
+    <string name="label_fetch">Sebedisa Sebaka sa Ka</string>
+    <string name="button_announcement">Bolela Tsebisô</string>
+    <string name="button_save">Boloka Diphetoho</string>
+
+    <!-- Reporting and Announcements -->
+    <string name="report_title">Etsa Tlaleho</string>
+    <string name="report_hint">Hlalosa ketsahalo eo o e tlalehang</string>
+    <string name="edit_announcement">Kenya dintlha tsa tsebiso ya hao:</string>
+
+    <!-- Dashboard and Settings -->
+    <string name="dashboard_title">Dashboard ya Mosebedisi</string>
+    <string name="settings_title">Di-setting</string>
+
+    <!-- Messages -->
+    <string name="success_message">Tshebetso e atlehile!</string>
+    <string name="error_message">Ho bile le phoso. Ka kopo leka hape.</string>
+    <string name="empty_field_error">Ka kopo tlatsa masimo ohle.</string>
+    <string name="password_mismatch_error">Li-password ha di tshwane.</string>
+    <string name="no_connection_error">Kgolagano e hlolehile, ka kopo leka hape!</string>
+
+    <!-- String arrays  -->
+    <string-array name="languages">
+        <item>Senyesemane</item>
+        <item>isiZulu</item>
+        <item>isiXhosa</item>
+        <item>Sesotho</item>
+        <item>Seburu</item>
+    </string-array>
+
+    <string-array name="categories">
+        <item>Tsohle</item>
+        <item>Kgwebo</item>
+        <item>Boithabiso</item>
+        <item>Kakaretso</item>
+        <item>Bophelo</item>
+        <item>Saense</item>
+        <item>Dipapadi</item>
+        <item>Phumantsho ya Setjhaba</item>
+        <item>Meaho</item>
+        <item>Thuto</item>
+        <item>Thekenoloji</item>
+        <item>Tse ding</item>
+    </string-array>
+
+    <string-array name="incident_type">
+        <item>Kotsi</item>
+        <item>Moroallo</item>
+        <item>Bosholu</item>
+        <item>Tsitsinyeho ya lefatshe</item>
+        <item>Motlakase</item>
+        <item>Mollo</item>
+        <item>Tse ding</item>
+    </string-array>
+</resources>

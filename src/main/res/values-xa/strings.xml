@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Information -->
+    <string name="app_name">Thusa_Final</string><string name="app_version">1.0.0</string>
+    <string name="default_web_client_id" translatable="false">520865643674-2rgtmesbcobbrblqdndp095imadklivu.apps.googleusercontent.com</string>
+
+    <!-- Welcome, Login, and Registration -->
+    <string name="welcome">Wamkelekile!</string>
+    <string name="login">Ngena</string>
+    <string name="register">Bhalisa</string>
+    <string name="label_register">Yenza i-Akhawunti yakho yeThusa</string>
+    <string name="link_register">Awunayo i-akhawunti? Bhalisa apha!</string>
+    <string name="google_sign_in">Ngena ngeGoogle</string>
+
+    <!-- Form Labels -->
+    <string name="label_name">Igama:</string>
+    <string name="label_username">Igama lomsebenzisi:</string>
+    <string name="label_email">I-imeyile:</string>
+    <string name="label_password">Iphasiwedi:</string>
+    <string name="label_confirm_password">Qinisekisa iphasiwedi:</string>
+    <string name="label_phone">Ifowuni:</string>
+    <string name="label_emergency">Unxibelelwano olungxamisekileyo:</string>
+    <string name="label_category">Udidi:</string>
+    <string name="label_incident_type">Uhlobo lwesiganeko:</string>
+    <string name="label_details">Iinkcukacha:</string>
+    <string name="location_text">Faka indawo:</string>
+    <string name="label_set_location">Indawo: Ayimiselwanga</string>
+    <string name="label_organiser">I-ID yomsebenzisi yomququzeleli</string>
+    <string name="label_time">Ixesha lomsitho (HH:MM):</string>
+
+    <!-- Buttons and Actions -->
+    <string name="submit_button">Ngenisa</string>
+    <string name="cancel_button">Rhoxisa</string>
+    <string name="report_button">Xela</string>
+    <string name="label_sos">SOS</string>
+    <string name="label_fetch">Sebenzisa Indawo Yam</string>
+    <string name="button_announcement">Thumela Isaziso</string>
+    <string name="button_save">Gcina Utshintsho</string>
+
+    <!-- Reporting and Announcements -->
+    <string name="report_title">Yenza Ingxelo</string>
+    <string name="report_hint">Chaza isiganeko osixelayo</string>
+    <string name="edit_announcement">Faka iinkcukacha zesaziso sakho:</string>
+
+    <!-- Dashboard and Settings -->
+    <string name="dashboard_title">Ideshibhodi Yomsebenzisi</string>
+    <string name="settings_title">Useto</string>
+
+    <!-- Messages -->
+    <string name="success_message">Umsebenzi uphumelele!</string>
+    <string name="error_message">Kukho impazamo. Nceda uzame kwakhona.</string>
+    <string name="empty_field_error">Nceda ugcwalise onke amasimi.</string>
+    <string name="password_mismatch_error">Iiphasiwedi azifanani.</string>
+    <string name="no_connection_error">Uqhagamshelwano aluphumelelanga, nceda uzame kwakhona!</string>
+
+    <!-- String arrays  -->
+    <string-array name="languages">
+        <item>IsiNgesi</item>
+        <item>isiZulu</item>
+        <item>isiXhosa</item>
+        <item>Sesotho</item>
+        <item>IsiBhulu</item>
+    </string-array>
+
+    <string-array name="categories">
+        <item>Zonke</item>
+        <item>Ishishini</item>
+        <item>Ulonwabo</item>
+        <item>Ngokubanzi</item>
+        <item>Impilo</item>
+        <item>Inzululwazi</item>
+        <item>Imidlalo</item>
+        <item>Ukufikelela kuLuntu</item>
+        <item>Iziseko</item>
+        <item>Imfundo</item>
+        <item>Itekhnoloji</item>
+        <item>Enye</item>
+    </string-array>
+
+    <string-array name="incident_type">
+        <item>Ingozi</item>
+        <item>Isikhukula</item>
+        <item>Uphango</item>
+        <item>Inyikima</item>
+        <item>Umbane</item>
+        <item>Umlilo</item>
+        <item>Enye</item>
+    </string-array>
+</resources>

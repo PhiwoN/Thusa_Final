@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- App Information -->
+    <string name="app_name">Thusa</string>
+    <string name="app_version">1.0.0</string>
+    <string name="default_web_client_id">520865643674-2rgtmesbcobbrblqdndp095imadklivu.apps.googleusercontent.com</string>
+
+    <!-- Welcome, Login, and Registration -->
+    <string name="welcome">Siyakwamukela ku Thusa!</string>
+    <string name="login">Ngena Lapha!</string>
+    <string name="register">Bhalisa Lapha!</string>
+    <string name="label_register">Yakha i-akhawunti yakho ye-Thusa</string>
+    <string name="link_register">Awunayo i-akhawunti? Bhalisa lapha!</string>
+    <string name="google_sign_in">Ngena nge-Google</string>
+
+    <!-- Form Labels -->
+    <string name="label_name">Igama:</string>
+    <string name="label_username">Igama lokubonisa:</string>
+    <string name="label_email">I-imeyili:</string>
+    <string name="label_password">Iphasiwedi:</string>
+    <string name="label_confirm_password">Qinisekisa iphasiwedi:</string>
+    <string name="label_phone">Ifoni:</string>
+    <string name="label_emergency">Oxhumana naye ngokuphuthumayo:</string>
+    <string name="label_category">Isigaba:</string>
+    <string name="label_incident_type">Uhlobo lwesigameko:</string>
+    <string name="label_details">Imininingwane:</string>
+    <string name="location_text">Faka indawo:</string>
+    <string name="label_set_location">Indawo: Ayisethiwe</string>
+    <string name="label_organiser">I-ID yomsebenzisi yomhlanganyeli</string>
+    <string name="label_time">Isikhathi somcimbi (HH:MM):</string>
+
+    <!-- Buttons and Actions -->
+    <string name="submit_button">Thumela</string>
+    <string name="cancel_button">Khansela</string>
+    <string name="report_button">Bika</string>
+    <string name="label_sos">SOS</string>
+    <string name="label_fetch">Sebenzisa Indawo Yami</string>
+    <string name="button_announcement">Thumela Isaziso</string>
+    <string name="button_save">Londoloza Izinguquko</string>
+
+    <!-- Reporting and Announcements -->
+    <string name="report_title">Umbiko wesigameko</string>
+    <string name="report_hint">Chaza isigameko</string>
+    <string name="edit_announcement">Faka imininingwane yesaziso sakho:</string>
+
+    <!-- Dashboard and Settings -->
+    <string name="dashboard_title">Ideshibhodi Yomsebenzisi</string>
+    <string name="settings_title">Izilungiselelo</string>
+
+    <!-- Message -->
+    <string name="success_message">Umsebenzi uphumelele!</string><string name="error_message">Kube khona iphutha. Sicela uzame futhi.</string>
+    <string name="empty_field_error">Sicela ugcwalise zonke izinkambu.</string>
+    <string name="password_mismatch_error">Amaphasiwedi awafani.</string>
+    <string name="no_connection_error">Ukuxhumeka kuhlulekile, sicela uzame futhi!</string>
+
+
+    <string-array name="languages">
+        <item>isiNgisi</item>
+        <item>isiZulu</item>
+        <item>isiXhosa</item>
+        <item>Sesotho</item>
+        <item>i-Afrikaans</item>
+    </string-array>
+
+    <string-array name="categories">
+        <item>Konke</item>
+        <item>Ibhizinisi</item>
+        <item>Ezokungcebeleka</item>
+        <item>Okuvamile</item>
+        <item>Ezempilo</item>
+        <item>Isayensi</item>
+        <item>Ezemidlalo</item>
+        <item>Ukufinyelela Komphakathi</item>
+        <item>Ingqalasizinda</item>
+        <item>Ezemfundo</item>
+        <item>Ezobuchwepheshe</item>
+        <item>Okunye</item>
+    </string-array>
+
+
+    <string-array name="incident_type">
+        <item>Ingozi</item>
+        <item>Ubugebengu</item>
+        <item>Izimo eziphuthumayo zempilo</item>
+        <item>Umlilo</item>
+        <item>Okunye</item>
+    </string-array>
+
+
+</resources>
